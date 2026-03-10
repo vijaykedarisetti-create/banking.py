@@ -1,0 +1,30 @@
+balance = 0
+
+def deposit():
+    global balance
+    amt = float(input("Enter amount: "))
+    balance += amt
+
+def withdraw():
+    global balance
+    amt = float(input("Enter amount: "))
+    if amt <= balance:
+        balance -= amt
+    else:
+        print("Insufficient balance")
+
+def check_balance():
+    print("Balance:", balance)
+
+while True:
+    print("1.Deposit 2.Withdraw 3.Check Balance 4.Exit")
+    ch = input("Choice: ")
+
+    if ch == "1":
+        deposit()
+    elif ch == "2":
+        withdraw()
+    elif ch == "3":
+        check_balance()
+    else:
+        break
